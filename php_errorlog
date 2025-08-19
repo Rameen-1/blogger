@@ -1,0 +1,10 @@
+[08-May-2025 10:31:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dby9ltb2dsdv7u.users' doesn't exist in /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/signup.php:9
+Stack trace:
+#0 /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/signup.php(9): mysqli->prepare('SELECT id FROM ...')
+#1 {main}
+  thrown in /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/signup.php on line 9
+[19-Aug-2025 11:12:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'dby9ltb2dsdv7u.blogs' doesn't exist in /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/index.php:24
+Stack trace:
+#0 /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/index.php(24): mysqli->query('SELECT * FROM b...')
+#1 {main}
+  thrown in /home/customer/www/rsoa151.rehanschool.us/public_html/blogger/index.php on line 24
